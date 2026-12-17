@@ -23,7 +23,7 @@ footer{text-align:center;padding:34px 20px;border-top:1px solid #e5d9c5;font-siz
 footer a{color:var(--accent)}
 @media(max-width:640px){.hero h1{font-size:1.9rem}header{flex-direction:column;gap:6px;padding:10px}.logo{font-size:1.1rem}nav a{margin:0 8px;font-size:.9rem}.btn.sec{margin:10px 0 0}}
 </style></head><body>
-<header><div class="logo">📚 Leiturista Nick</div><nav><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#livros">Livros revisados</a><a href="#como">Como funciona</a><a href="#contato">Contato</a></nav></header>
+<header><div class="logo">📚 Leiturista Nick</div><nav><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="livros.html">Livros revisados</a><a href="#como">Como funciona</a><a href="#contato">Contato</a></nav></header>
 <div class="hero"><div class="mono">LN</div><h1>Leiturista Nick</h1>
 <p>Gaúcha, apaixonada por livros. Análises honestas, indicações de leitura e revisão e leitura crítica por preço acessível.</p>
 <a class="btn" href="https://wa.me/555185890659?text=Ol%C3%A1%2C%20Nick!%20Vim%20pelo%20seu%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank">💬 Pedir orçamento no WhatsApp</a>
@@ -34,23 +34,9 @@ footer a{color:var(--accent)}
 <div class="card"><h3>🔎 Leitura crítica</h3><p>Análise da história, dos personagens, do ritmo e da estrutura, com apontamentos claros do que funciona e do que pode melhorar.</p></div>
 <div class="card"><h3>📖 Resenhas e indicações</h3><p>Análises honestas e indicações de leitura no Instagram, para leitores e para autores divulgarem suas obras.</p></div>
 </div></section>
-<section id="livros"><h2>📚 Livros que revisei</h2>
-<p style="text-align:center">Obras publicadas que passaram pela minha revisão e leitura crítica.</p>
-<div class="cards">
-<div class="card livro"><img src="capas/no-coracao-da-torre.jpg" alt="Capa de No Coração da Torre" loading="lazy"><div><h3>No Coração da Torre</h3><p>Anika Myst</p></div></div>
-<div class="card livro"><img src="capas/amor-imaginario.jpg" alt="Capa de Amor Imaginário" loading="lazy"><div><h3>Amor Imaginário</h3><p>Carolina Silva</p></div></div>
-<div class="card livro"><img src="capas/sob-o-dominio-dele.jpg" alt="Capa de Sob o Domínio Dele" loading="lazy"><div><h3>Sob o Domínio Dele</h3><p>Carolina Silva</p></div></div>
-<div class="card livro"><img src="capas/a-noite-que-te-conheci.jpg" alt="Capa de A Noite que te Conheci" loading="lazy"><div><h3>A Noite que te Conheci</h3><p>Thaynara Bona</p></div></div>
-<div class="card livro"><img src="capas/a-ultima-chama-do-reino.jpg" alt="Capa de A Última Chama do Reino" loading="lazy"><div><h3>A Última Chama do Reino</h3><p>Thaynara Bona</p></div></div>
-<div class="card livro"><img src="capas/maes-solteiras-tambem-amam.jpg" alt="Capa de Mães Solteiras Também Amam" loading="lazy"><div><h3>Mães Solteiras Também Amam</h3><p>Cassia Cristina</p></div></div>
-<div class="card livro"><img src="capas/entre-sangue-e-sacrificio.jpg" alt="Capa de Entre Sangue e Sacrifício" loading="lazy"><div><h3>Entre Sangue e Sacrifício</h3><p>Esther Castro</p></div></div>
-<div class="card livro"><img src="capas/um-presente-inesperado.jpg" alt="Capa de Um Presente Inesperado" loading="lazy"><div><h3>Um Presente Inesperado</h3><p>Bruna Caroline</p></div></div>
-<div class="card livro"><img src="capas/simplesmente-amor.jpg" alt="Capa de Simplesmente Amor" loading="lazy"><div><h3>Simplesmente Amor</h3><p>Gabriela Pereira</p></div></div>
-<div class="card livro"><img src="capas/o-fim.jpg" alt="Capa de O Fim" loading="lazy"><div><h3>O Fim</h3><p>Everson J. Gariglio</p></div></div>
-<div class="card livro"><img src="capas/meus-pensamentos.jpg" alt="Capa de Meus Pensamentos, Vozes Interiores 2" loading="lazy"><div><h3>Meus Pensamentos, Vozes Interiores 2</h3><p>Everson J. Gariglio</p></div></div>
-<div class="card livro"><img src="capas/das-trevas-a-luz.jpg" alt="Capa de Das Trevas à Luz" loading="lazy"><div><h3>Das Trevas à Luz</h3><p>Everson J. Gariglio</p></div></div>
-<div class="card livro"><img src="capas/o-arquiteto-do-silencio.jpg" alt="Capa de O Arquiteto do Silêncio" loading="lazy"><div><h3>O Arquiteto do Silêncio</h3><p>Everson J. Gariglio</p></div></div>
-</div></section>
+<section id="livros" style="text-align:center"><h2>📚 Livros que revisei</h2>
+<p>Já são 13 obras publicadas que passaram pela minha revisão e leitura crítica.</p>
+<a class="btn" href="livros.html">Ver os livros revisados →</a></section>
 <section id="depoimentos"><h2>💬 Feedback de autores</h2>
 <div class="cards">
 <div class="card"><h3>Carolina Silva</h3><p>Autora de "Sob o Domínio Dele" e "Amor Imaginário" — depoimento em breve.</p></div>
@@ -77,8 +63,40 @@ function enviarFeedbackEmail(){window.location.href='mailto:leituristanick@gmail
 <div class="passo"><b>3</b>Recebe o orçamento e o prazo, sem compromisso</div>
 <div class="passo"><b>4</b>Aprovando, o trabalho começa e você acompanha tudo</div>
 </div></section>
+<section id="precos"><h2>💰 Tabela de valores</h2>
+<p style="text-align:center">Revisão e análise, conforme o tamanho do livro. Prazo de entrega de <strong>5 a 7 dias</strong>, negociável em caso de urgência.</p>
+<div class="cards">
+<div class="card"><h3>Até 150 páginas</h3><p><strong>R$ 50,00</strong></p></div>
+<div class="card"><h3>De 151 a 300 páginas</h3><p><strong>R$ 70,00</strong></p></div>
+<div class="card"><h3>De 301 a 450 páginas</h3><p><strong>R$ 100,00</strong></p></div>
+<div class="card"><h3>De 451 a 550 páginas</h3><p><strong>R$ 150,00</strong></p></div>
+<div class="card"><h3>Acima de 550 páginas</h3><p><strong>Valor a combinar</strong></p></div>
+</div>
+<p style="text-align:center">A divulgação ocorre de forma gratuita no perfil do Instagram, logo após o lançamento do livro.</p></section>
+<section id="faq"><h2>❓ Perguntas frequentes</h2>
+<div class="cards">
+<div class="card"><h3>Você revisa qualquer gênero?</h3><p>Sim, reviso qualquer gênero.</p></div>
+<div class="card"><h3>Como mando meu arquivo?</h3><p>Costumo receber os arquivos compartilhados via Docs.</p></div>
+<div class="card"><h3>Como funciona o pagamento?</h3><p>O pagamento podemos combinar.</p></div>
+<div class="card"><h3>Qual o prazo de entrega?</h3><p>De 5 a 7 dias, podendo ser negociável em caso de urgência.</p></div>
+</div></section>
+<section id="orcamento"><h2>📝 Pedir orçamento</h2>
+<div class="card" style="max-width:620px;margin:0 auto;text-align:left">
+<label>Nome<br><input id="or-nome" type="text" style="width:100%;padding:11px;border:1px solid #d9c8a9;border-radius:9px;margin:6px 0 14px;font-size:1rem"></label>
+<label>Contato<br><input id="or-contato" type="text" placeholder="WhatsApp ou e-mail" style="width:100%;padding:11px;border:1px solid #d9c8a9;border-radius:9px;margin:6px 0 14px;font-size:1rem"></label>
+<label>Tema do livro<br><input id="or-tema" type="text" style="width:100%;padding:11px;border:1px solid #d9c8a9;border-radius:9px;margin:6px 0 14px;font-size:1rem"></label>
+<label>Número de páginas<br><input id="or-paginas" type="number" min="1" style="width:100%;padding:11px;border:1px solid #d9c8a9;border-radius:9px;margin:6px 0 14px;font-size:1rem"></label>
+<label>Se passa no passado, presente ou futuro?<br><select id="or-tempo" style="width:100%;padding:11px;border:1px solid #d9c8a9;border-radius:9px;margin:6px 0 16px;font-size:1rem"><option>Passado</option><option>Presente</option><option>Futuro</option></select></label>
+<div style="text-align:center"><button class="btn" style="border:0;cursor:pointer;font-size:1rem" onclick="enviarOrcamento()">💬 Pedir orçamento no WhatsApp</button></div>
+</div>
+<script>
+function enviarOrcamento(){var v=function(id){return document.getElementById(id).value.trim();};
+var t='Olá, Nick! Quero pedir um orçamento.\nNome: '+v('or-nome')+'\nContato: '+v('or-contato')+'\nTema do livro: '+v('or-tema')+'\nNúmero de páginas: '+v('or-paginas')+'\nSe passa no: '+v('or-tempo').toLowerCase();
+window.open('https://wa.me/555185890659?text='+encodeURIComponent(t),'_blank');}
+</script></section>
 <section id="contato" style="text-align:center"><h2>Vamos conversar?</h2>
 <p>Peça um orçamento sem compromisso ou tire sua dúvida.<br>E-mail: <a href="mailto:leituristanick@gmail.com" style="color:var(--accent)">leituristanick@gmail.com</a></p>
 <a class="btn" href="https://wa.me/555185890659?text=Ol%C3%A1%2C%20Nick!%20Vim%20pelo%20seu%20site." target="_blank">💬 Chamar no WhatsApp</a></section>
 <footer>Leiturista Nick · RS<br><a href="https://www.instagram.com/leiturista_nick/" target="_blank">@leiturista_nick</a> · Site feito por VSGJunior tecnologia</footer>
+<a href="https://wa.me/555185890659?text=Ol%C3%A1%2C%20Nick!%20Vim%20pelo%20seu%20site." target="_blank" aria-label="Chamar no WhatsApp" style="position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;font-size:28px;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:99">💬</a>
 </body></html>
