@@ -56,7 +56,21 @@ footer a{color:var(--accent)}
 <div class="card"><h3>Carolina Silva</h3><p>Autora de "Sob o Domínio Dele" e "Amor Imaginário" — depoimento em breve.</p></div>
 <div class="card"><h3>Cassia Cristina</h3><p>Autora de "Mães Solteiras Também Amam" — depoimento em breve.</p></div>
 <div class="card"><h3>Everson J. Gariglio</h3><p>Autor de "O Arquiteto do Silêncio" e outras obras — depoimento em breve.</p></div>
-</div></section>
+</div><div class="card" style="max-width:620px;margin:26px auto 0;text-align:left">
+<h3 style="text-align:center">✍️ Deixe seu feedback</h3>
+<label>Seu nome<br><input id="fb-nome" type="text" placeholder="Ex.: Maria Silva" style="width:100%;padding:11px;border:1px solid #d9c8a9;border-radius:9px;margin:6px 0 14px;font-size:1rem"></label>
+<label>Livro ou serviço<br><input id="fb-livro" type="text" placeholder="Ex.: revisão do meu romance" style="width:100%;padding:11px;border:1px solid #d9c8a9;border-radius:9px;margin:6px 0 14px;font-size:1rem"></label>
+<label>Seu feedback<br><textarea id="fb-texto" rows="4" placeholder="Conte como foi trabalhar com a Nick..." style="width:100%;padding:11px;border:1px solid #d9c8a9;border-radius:9px;margin:6px 0 16px;font-size:1rem;font-family:inherit"></textarea></label>
+<div style="text-align:center"><button class="btn" style="border:0;cursor:pointer;font-size:1rem" onclick="enviarFeedback()">💬 Enviar pelo WhatsApp</button>
+<button class="btn sec" style="border:0;cursor:pointer;font-size:1rem" onclick="enviarFeedbackEmail()">✉️ Enviar por e-mail</button></div>
+<p style="text-align:center;font-size:.9rem">Ao enviar, seu feedback chega direto para a Nick e pode aparecer aqui no site.</p></div>
+<script>
+function textoFeedback(){var n=document.getElementById('fb-nome').value.trim(),l=document.getElementById('fb-livro').value.trim(),t=document.getElementById('fb-texto').value.trim();
+return 'Olá, Nick! Meu nome é '+(n||'(sem nome)')+'. '+(l?'Sobre: '+l+'. ':'')+'Meu feedback: '+(t||'(sem texto)');}
+function enviarFeedback(){window.open('https://wa.me/555185890659?text='+encodeURIComponent(textoFeedback()),'_blank');}
+function enviarFeedbackEmail(){window.location.href='mailto:leituristanick@gmail.com?subject='+encodeURIComponent('Feedback para o site')+'&body='+encodeURIComponent(textoFeedback());}
+</script>
+</section>
 <section id="como"><h2>Como funciona</h2><div class="passos">
 <div class="passo"><b>1</b>Você chama no WhatsApp e conta o que precisa</div>
 <div class="passo"><b>2</b>Envia o texto ou o livro para avaliação</div>
